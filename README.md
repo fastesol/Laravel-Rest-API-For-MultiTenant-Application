@@ -28,7 +28,7 @@ A single user account can be assigned to **multiple tenants**, each with differe
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Laravel-Rest-API-For-MultiTenant-Application.git
+git clone https://github.com/fastesol/Laravel-Rest-API-For-MultiTenant-Application.git
 cd Laravel-Rest-API-For-MultiTenant-Application
 ```
 
@@ -48,7 +48,7 @@ Update required variables in `.env`:
 
 ```env
 APP_NAME="Laravel-Rest-API-For-MultiTenant-Application"
-DB_DATABASE=dentist_multi
+DB_DATABASE=multitenant
 DB_USERNAME=root
 DB_PASSWORD=
 MAIL_MAILER=smtp
